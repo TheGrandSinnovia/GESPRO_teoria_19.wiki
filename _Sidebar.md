@@ -5,3 +5,5 @@
 **Gestión Ágil**
 
 * [Características del nuevo escenario](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Caracter%C3%ADsticas-del-nuevo-escenario)
+
+* [https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Modelo-de-la-Cebolla-Organizacional](Modelo de la Cebolla Organizacional)
