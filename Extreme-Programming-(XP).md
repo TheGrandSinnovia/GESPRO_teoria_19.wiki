@@ -11,3 +11,9 @@ Es quizás la aproximación que más fielmente sigue los principios plasmados en
 * Desarrollador: Identificar el backlog que define el cliente y programarlo.
 * Tracker: Es el encargado del seguimiento. Es un rol opcional que puede ser asumido por el equipo o puede ser auto-organizado. Debe comprobar cuánto se aproximan las estimaciones a la duración real.
 * Entrenador: El encargado de asegurarse de que el equipo entiende e implementa correctamente las prácticas de XP.
+
+## Prácticas
+
+* Equipo: Multifuncional y multidisciplinar.
+* Junto: El equipo de trabajo debe desarrollar en conjunto.
+* Programación en parejas: Con un _conductor_ y un _observador_. El _conductor_ programa y el _observador_ va comprobando y revisando.
