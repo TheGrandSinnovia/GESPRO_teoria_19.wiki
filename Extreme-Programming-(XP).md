@@ -1,6 +1,6 @@
 # Extreme Programming (XP)
 
-Es quizás la aproximación que más fielmente sigue los principios plasmados en el manifesto de la metodología ágil. Algunos de los preceptos en los que se basa son la comunicación, la respuesta rápida a los cambios, la simplicidad en el código, la filosogía YAGNI (You aren't gonna need it) de no añadir funciones hasta que no se necesiten (enmarcado en Do the simplest thing that could possibly work, DTSTTCPW) , y la comunicaión entre miembros del equipo (incluso trabajando por parejas) y con los usuarios.
+Es quizás la aproximación que más fielmente sigue los principios plasmados en el manifesto de la metodología ágil. Algunos de los preceptos en los que se basa son la comunicación, la respuesta rápida a los cambios, la simplicidad en el código, la filosogía **YAGNI** (You aren't gonna need it) de no añadir funciones hasta que no se necesiten (enmarcado en Do the simplest thing that could possibly work, **DTSTTCPW**) , y la comunicaión entre miembros del equipo (incluso trabajando por parejas) y con los usuarios.
 
 ## Roles
 
