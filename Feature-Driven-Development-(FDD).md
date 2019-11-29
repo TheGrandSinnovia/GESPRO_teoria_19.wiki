@@ -1,4 +1,4 @@
-# Feature Driven Developement (FDD)
+# Feature Driven Development (FDD)
 
 Ideado por Jeff De Luca con el objetivo de desarrollar un proyecto basándose en los requisitos que desean los usuarios.
 
