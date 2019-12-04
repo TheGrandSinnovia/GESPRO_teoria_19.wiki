@@ -13,3 +13,16 @@ Es un sistema de desarrollo que se basa en el uso de _sprints_, que son preiodos
    * A los usuarios.
    * A la comunidad.
 * Coraje para asumir errores y afrontar problemas.
+
+# Roles
+
+Todas las personas que intervienen o tienen relación directa o indirecta con el proyecto pueden dividirse en dos grupos:
+* Comprometidos: Realiza algún trabajo en el proyecto.
+* Implicados: Están interesados en el proyecto.
+
+# Eventos
+
+* Reunión de planificación: Determina que elementos se entregarán y cómo se logrará el trabajo.
+* Daily: Breve reunión en la que cada miembro expone progreso desde la última stand-up, planificación del trabajo e impedimentos que dificulten el progreso.
+* Revisión del Sprint: Se valora el trabajo completado durante el Sprint y en función de eso el propietario del producto acepta o rechaza el trabajo.
+* Retrospectiva: Reunión final del equipo en el Sprint. Se determina que salio bien y mal y que se puede hacer para mejorar en el próximo Sprint.
