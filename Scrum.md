@@ -59,5 +59,14 @@ Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las q
 
 * Entradas
     * Pila del sprint
-    * gráfico de avance
+    * Gráfico de avance
     * Tareas realizadas por cada componente del equipo
+* Resultados
+    * Pila del sprint
+    * Gráfico de avance
+    * Identificación de necesidades e impedimentos
+* Formato de la reunión: Reunión en la que esta presente todo el equipo. Cada miembro del equipo expone:
+    * Tarea en la que trabajó ayer
+    * Tareas en las que trabajará hoy
+    * Necesidades especiales o impedimentos previstos.
+    * El miembro adicionalmente actualiza en el sprint backlog el tiempo de trabajo pendiente en las tareas que se le han asignado.
