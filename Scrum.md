@@ -53,3 +53,11 @@ Todas las personas que intervienen o tienen relación directa o indirecta con el
 * 4ª ceremonia: Sprint retrospective: Se realiza después del Sprint review. Su objetivo es hacer una reflexión sobre le último Sprint e identificar posibles mejoras para el siguiente.
 * 5ª ceremonia: Sprint grooming o Refinement: Participa todo el equipo Scrum. El objetivo de esta reunión es la optimización del Backlog, y para ello se revisa la definición de cada elemento Backlog y su priorización.
 
+# Medición y seguimiento
+
+Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las que esta trabajando, si ha encontrado algún impedimento y actualiza la pila del sprint.
+
+* Entradas
+    * Pila del sprint
+    * gráfico de avance
+    * Tareas realizadas por cada componente del equipo
