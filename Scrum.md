@@ -41,3 +41,15 @@ Todas las personas que intervienen o tienen relación directa o indirecta con el
 * División por happy/unhappy flow: describe un flujo en que todo va bien o hay desviaciones, excepciones o problemas.
 * División por opciones/plataformas de entrada: Útil para casos de productos que han de rodar en diferentes plataformas.
 * División por tipos de datos o parámetros: Divide una historia en función de sus parámetros de entrada o salida.
+
+# Reuniones
+
+* 1ª ceremonia: Sprint planing: Reunión que se realiza al comienzo de cada Sprint. Participa todo el equipo y tiene el objetivo de determinar cuales son los elementos en los que se va a trabajar durante el Sprint.
+* 2ª ceremonia: reunión diaria de 15 minutos en la que cada miembro del equipo responde a tres preguntas:
+    * ¿Qué hice ayer para contribuir al Sprint Goal?
+    * ¿Qué voy a hacer hoy para contribuir al Sprint Goal?
+    * ¿Tengo algún impedimento que me impida entregar?
+* 3ª ceremonia: Sprint review: reunión realizada al final del Sprint. Participan el product owner y el equipo de desarrollo que presentan a los stakeholders el incremento terminado y se actualiza el product backlog.
+* 4ª ceremonia: Sprint retrospective: Se realiza después del Sprint review. Su objetivo es hacer una reflexión sobre le último Sprint e identificar posibles mejoras para el siguiente.
+* 5ª ceremonia: Sprint grooming o Refinement: Participa todo el equipo Scrum. El objetivo de esta reunión es la optimización del Backlog, y para ello se revisa la definición de cada elemento Backlog y su priorización.
+
