@@ -55,7 +55,7 @@ Todas las personas que intervienen o tienen relación directa o indirecta con el
 
 # Medición y seguimiento
 
-Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las que esta trabajando, si ha encontrado algún impedimento y actualiza la pila del sprint.
+Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las que esta trabajando, si ha encontrado algún impedimento y actualiza la pila del sprint. Las
 
 * Entradas
     * Pila del sprint
@@ -65,7 +65,7 @@ Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las q
     * Pila del sprint
     * Gráfico de avance
     * Identificación de necesidades e impedimentos
-* Formato de la reunión: Reunión en la que esta presente todo el equipo. Cada miembro del equipo expone:
+* Formato de la reunión: Reunión en la que esta presente todo el equipo. Se emplea un formato de pila de tareas en una pizarra junto con el gráfico de avance del sprint. Cada miembro del equipo expone:
     * Tarea en la que trabajó ayer
     * Tareas en las que trabajará hoy
     * Necesidades especiales o impedimentos previstos.
