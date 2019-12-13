@@ -5,3 +5,5 @@
 *Historia: es la representación de un determinado requisito.
 
 *Tarea: es el resultado de la descomposición de las historias de usuario en unidades de trabajo.
+
+![requisitos_agiles](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/blob/master/docs/imagenes/Requisitos_agiles.png)
