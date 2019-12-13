@@ -12,7 +12,17 @@
 
 * [Agile Unified Process (AUP)](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Agile-Unified-Process-(AUP))
 
+* [Adaptive Software Developement (ASD)](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Adaptive-Software-Development-(ASD))
+
+* [Extreme Programming (XP)](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Extreme-Programming-(XP))
+
+* [Feature Driven Developement (FDD)](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Feature-Driven-Development-(FDD))
+
 * [Objetivos y preferencias de la gestión agil](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Objetivos-y-preferencias-de-la-gesti%C3%B3n-%C3%A1gil)
+
+* [Scrum](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Scrum)
+
+* [Test Driven Development (TDD)] (https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Test-Driven-Development-(TDD))
 
 * [Estrategias para la estimación de trabajos](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/wiki/Estrategias-para-la-estimaci%C3%B3n-de-trabajos)
 
