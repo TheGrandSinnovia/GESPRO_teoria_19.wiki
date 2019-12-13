@@ -123,6 +123,8 @@ Es importante destacar que la gestión ágil no determina el avance del proyecto
 
 La complejidad de las técnicas de estimación crece exponencialmente a medida que se intenta incrementar la fiabilidad y la precisión de los resultados o aumenta el tamaño de la tarea estimada (cuanto más compleja sea una tarea, más compleja será realizar su estimación). Debido a estos motivos, la estrategia ágil no profundiza en estimaciones precisas, emplea la técnica del "juicio de expertos" y descompone las tareas de los Sprints en subtareas más pequeñas, si las estimaciones superan los rangos de las 16-20 horas de trabajo. 
 
+# Estimación de trabajo
+
 Para la estimación del trabajo se utilizan las siguientes dos técnicas:
 * Cálculo del pívot
 * Estimación de tareas
