@@ -119,10 +119,6 @@ En lo referente al trabajo, tenemos dos tipos de trabajo:
     * Estimación del esfuerzo y la duración prevista para completar el trabajo (tareas, historias de usuario o epics) 
     * Se utiliza para determinar el avance del proyecto, y de cada sprint. 
 
-Es importante destacar que la gestión ágil no determina el avance del proyecto por el trabajo ya realizado, sino por el trabajo pendiente de realizar. 
+Es importante destacar que la gestión ágil no determina el avance del proyecto por el trabajo ya realizado, sino por el trabajo pendiente de realizar. Para realizar una estimación del trabajo que hay que realizar, hay que tener en cuenta que no es posible estimar con precisión ni el trabajo ni el tiempo que va a llevar el desarrollo de un requisito. Esta estimación se basa en la experiencia del profesional que realice la estimación en base a los que a conllevado en otro proyectos ya realizados con anterioridad. 
 
-Para realizar una estimación del trabajo que hay que realizar, hay que tener en cuenta que no es posible estimar con precisión ni el trabajo ni el tiempo que va a llevar el desarrollo de un requisito. Esta estimación se basa en la experiencia del profesional que realice la estimación en base a los que a conllevado en otro proyectos ya realizados con anterioridad. 
-
-La complejidad de las técnicas de estimación crece exponencialmente a medida que se intenta incrementar la fiabilidad y la precisión de los resultados o aumenta el tamaño de la tarea estimada (cuanto más compleja sea una tarea, más compleja será realizar su estimación). 
-
-Debido a estos motivos, la estrategia ágil no profundiza en estimaciones precisas, emplea la técnica del "juicio de expertos" y descompone las tareas de los Sprints en subtareas más pequeñas, si las estimaciones superan los rangos de las 16-20 horas de trabajo. 
+La complejidad de las técnicas de estimación crece exponencialmente a medida que se intenta incrementar la fiabilidad y la precisión de los resultados o aumenta el tamaño de la tarea estimada (cuanto más compleja sea una tarea, más compleja será realizar su estimación). Debido a estos motivos, la estrategia ágil no profundiza en estimaciones precisas, emplea la técnica del "juicio de expertos" y descompone las tareas de los Sprints en subtareas más pequeñas, si las estimaciones superan los rangos de las 16-20 horas de trabajo. 
