@@ -71,7 +71,7 @@ Reunión diaria de 15 minutos en las que cada miembro expone las tareas en las q
     * Necesidades especiales o impedimentos previstos.
     * El miembro adicionalmente actualiza en el sprint backlog el tiempo de trabajo pendiente en las tareas que se le han asignado.
 
-# ¿Por qué medir? 
+## ¿Por qué medir? 
 
 La información es la materia prima de la toma de decisiones, puede ser objetivamente cuantificada proporcionando criterios objetivos de gestión y seguimiento. Scrum Management considera tres fondos de escala con los que se puede medir el trabajo: 
 
@@ -81,7 +81,7 @@ La información es la materia prima de la toma de decisiones, puede ser objetiva
 
 Medir es útil pero también es costoso, añade burocracia y el objetivo es trabajar con la mejor relación valor/simplicidad. Medir no es un fin en sí mismo, sino que debe aportar valor tanto al equipo de desarrollo como al cliente, por lo que los parámetros que debemos medir es porque se va a utilizar esa funcionalidad, cuál es el valor que aporta, cuál es podemos omitir, y qué decisiones se pueden tomar sin esa información. 
 
-# Herramientas de medición 
+## Herramientas de medición 
 
 Para medir el desarrollo del proyecto se utilizan diferentes herraminetas. Una de ellas es el gráfico de producto o burn-up. Este gráfico muestra el plan general de desarrollo del producto y la traza de su evolución en un solo vistazo. se compone de: 
 
@@ -128,3 +128,27 @@ La complejidad de las técnicas de estimación crece exponencialmente a medida q
 Para la estimación del trabajo se utilizan las siguientes dos técnicas:
 * Cálculo del pívot
 * Estimación de tareas
+
+
+# Estimación del trabajo
+
+Es importante destacar que la gestión ágil no determina el avance del proyecto por el trabajo ya realizado, sino por el trabajo pendiente de realizar. Para realizar una estimación del trabajo que hay que realizar, hay que tener en cuenta que no es posible estimar con precisión ni el trabajo ni el tiempo que va a llevar el desarrollo de un requisito. Esta estimación se basa en la experiencia del profesional que realice la estimación en base a los que a conllevado en otro proyectos ya realizados con anterioridad. 
+
+* A menudo, realizar estimaciones precisas de la duración y la cantidad de trabajo que supone un determniado requisito es muy complejo.
+* Cuanto **más grande** es la tarea a analizar y **más precisa** quiere hacerse la estimación, _**más difícil**_ es hacer una estimación correcta.
+* Por ello, la metodología ágil no se centra en hacer estimaciones perfectas basadas en análisis costosos.
+* Se confía en el **jucio y la estimación común del equipo de expertos** que van a desarrollar esa fase del proyecto.
+
+## Proceso de estimación del trabajo
+
+Se puede subdividir en las siguientes fases fundamentales:
+1. El cliente lee la "Story"
+2. El equipo estima la duración de esta.
+3. Todos los miembros del equipo debaten si la duración estimada es la correcta.
+4. Se vuelve a elaborar la estimación basada en el feedback que se ha obtenido del equipo.
+
+## Planning Poker
+
+Con el motivo de facilitar la estimación James Grening elaboró un juego de cartas. Esta baraja cuenta de 8 cartas (incialmente, aunque hay variantes). Una tarea es asignada una carta que actuará como pivote. A partir de este pivote se calculará cuántos múltiplos durarán el resto de tareas en comparación con la tarea pivote. Se dispone de una carta con el símbolo de infinito, lo que normamlemente quiere decir que una determinada tarea ha de decomponerse en subtareas. Cada participante propone su estimación de duración para una determinada tarea. Si las duraciones son muy dispares, cada miembro debate el motivo de su elección y se vuelve a estimar. Cabe mencionar que se dispone de una variante que emplea números de la sucesión de **Fibonacci**.
+
+![planing-poker](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/blob/master/docs/imagenes/planning-poker-cards.png)
