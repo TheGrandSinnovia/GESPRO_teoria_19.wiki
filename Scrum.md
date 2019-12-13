@@ -123,13 +123,6 @@ Es importante destacar que la gestión ágil no determina el avance del proyecto
 
 La complejidad de las técnicas de estimación crece exponencialmente a medida que se intenta incrementar la fiabilidad y la precisión de los resultados o aumenta el tamaño de la tarea estimada (cuanto más compleja sea una tarea, más compleja será realizar su estimación). Debido a estos motivos, la estrategia ágil no profundiza en estimaciones precisas, emplea la técnica del "juicio de expertos" y descompone las tareas de los Sprints en subtareas más pequeñas, si las estimaciones superan los rangos de las 16-20 horas de trabajo. 
 
-# Estimación de trabajo
-
-Para la estimación del trabajo se utilizan las siguientes dos técnicas:
-* Cálculo del pívot
-* Estimación de tareas
-
-
 # Estimación del trabajo
 
 Es importante destacar que la gestión ágil no determina el avance del proyecto por el trabajo ya realizado, sino por el trabajo pendiente de realizar. Para realizar una estimación del trabajo que hay que realizar, hay que tener en cuenta que no es posible estimar con precisión ni el trabajo ni el tiempo que va a llevar el desarrollo de un requisito. Esta estimación se basa en la experiencia del profesional que realice la estimación en base a los que a conllevado en otro proyectos ya realizados con anterioridad. 
@@ -152,3 +145,7 @@ Se puede subdividir en las siguientes fases fundamentales:
 Con el motivo de facilitar la estimación James Grening elaboró un juego de cartas. Esta baraja cuenta de 8 cartas (incialmente, aunque hay variantes). Una tarea es asignada una carta que actuará como pivote. A partir de este pivote se calculará cuántos múltiplos durarán el resto de tareas en comparación con la tarea pivote. Se dispone de una carta con el símbolo de infinito, lo que normamlemente quiere decir que una determinada tarea ha de decomponerse en subtareas. Cada participante propone su estimación de duración para una determinada tarea. Si las duraciones son muy dispares, cada miembro debate el motivo de su elección y se vuelve a estimar. Cabe mencionar que se dispone de una variante que emplea números de la sucesión de **Fibonacci**.
 
 ![planing-poker](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/blob/master/docs/imagenes/planning-poker-cards.png)
+
+Para la estimación del trabajo también se utilizan las siguientes dos técnicas:
+* Cálculo del pívot
+* Estimación de tareas
