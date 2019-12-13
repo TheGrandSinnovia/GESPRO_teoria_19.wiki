@@ -16,3 +16,4 @@ El producto no es solo valioso por su valor en el momento de su lanzamiento, sin
 3. La colaboración con el cliente frente a la negociación contractual.
 4. Las personas y su interacción por encima de los procesos y las herramientas.
 
+![imagenHome](https://github.com/TheGrandSinnovia/GESPRO_teoria_19/blob/master/docs/imagenes/modern agile.jpg)
