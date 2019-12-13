@@ -109,7 +109,7 @@ A la hora de hablar de tiempo tenemos que diferenciar entre el tiempo real y el 
 * El tiempo real es el tiempo efectivo de trabajo. Es el equivalente a la jornada laboral 
 * El tiempo ideal es el tiempo de trabajo necesario para realizar el sprint en condiciones ideales. Esto quiere decir sin ninguna interrupción, pausa, distracción o atención a otra tarea que no sea la del sprint. 
 
-#Trabajo
+# Trabajo
 
 En lo referente al trabajo, tenemos dos tipos de trabajo: 
 
