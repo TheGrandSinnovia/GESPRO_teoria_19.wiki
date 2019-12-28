@@ -1,6 +1,6 @@
 # Adaptive Software Development (ASD)
 
-Extiende la rama del Rapid Aplication Developement (RAD). Se basa en una planificatión ligera y el aprendizaje continuo para adaptarse rápidamente a los cambios.
+Extiende la rama del Rapid Aplication Developement (RAD). Se basa en una planificación ligera y el aprendizaje continuo para adaptarse rápidamente a los cambios.
 
 ## Etapas
 
